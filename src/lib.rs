@@ -1,3 +1,4 @@
+pub mod survey;
 use std::collections::HashSet;
 #[derive(Debug, PartialEq)]
 pub struct Trip {

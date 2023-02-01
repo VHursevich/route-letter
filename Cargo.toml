@@ -2,3 +2,4 @@
 name = "route-letter"
 version = "0.1.0"
 edition = "2021"
+description = "Trace turn instructions and locate the first repeated block using segment intersections"
