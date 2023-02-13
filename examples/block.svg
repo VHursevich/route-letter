@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img">
+<title>72 blocks, finish (6, -2), 8 blocks from home
+first return (2, 2) at step 64, first seen at 40, loop 24 blocks</title>
+<defs><pattern id="grid" x="206.053" y="312.632" width="34.211" height="34.211" patternUnits="userSpaceOnUse"><path d="M0 34.211V0H34.211" stroke="#c1cccd" fill="none"/></pattern></defs>
+<rect width="720" height="460" fill="#faf8ef"/>
+<rect width="720" height="420" fill="url(#grid)"/>
+<g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<polyline stroke="#284c62" points="206.053,312.632 513.947,312.632 513.947,175.789 685.000,175.789 685.000,38.947 377.105,38.947 377.105,107.368 308.684,107.368 308.684,244.211 35.000,244.211 35.000,73.158 274.474,73.158 274.474,381.053 411.316,381.053"/>
+<polyline stroke="#bf4a1f" points="274.474,244.211 35.000,244.211 35.000,73.158 274.474,73.158 274.474,244.211"/><circle stroke="#bf4a1f" cx="274.474" cy="244.211" r="14"/>
+</g>
+<circle cx="206.053" cy="312.632" fill="white" r="8" stroke="#284c62" stroke-width="3"/>
+<rect x="406.316" y="376.053" width="10" height="10" fill="#192b3a"/>
+<text font-family="monospace" font-size="16" fill="#192b3a" x="20" y="446">N ↑    grid step: 1    ○ start    ■ finish</text></svg>
